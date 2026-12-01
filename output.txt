@@ -1,0 +1,20 @@
+function definition detected
+420
+84
+176400
+5
+350
+1
+0
+1
+100
+1
+2
+3
+4
+5
+3
+2
+1
+function call detected
+program ended

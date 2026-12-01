@@ -1,0 +1,56 @@
+func square(integer x) :-> integer {
+    giveback x;
+}
+
+integer main() {
+    integer a, b, c, d, e, s, i, n;
+    real v;
+    character g;
+
+    a = 85;
+    b = 90;
+    c = 70;
+    d = 100;
+    e = 75;
+
+    s = a + b + c + d + e;
+    write s;
+
+    v = s / 5;
+    write v;
+
+    write s ** 2;
+    write -a + b;
+    write (a + b) * 2;
+    write a > c;
+    write b == d;
+
+    if (v >= 80) {
+        write 1;
+    }
+    elif (v >= 60) {
+        write 2;
+    }
+    otherwise {
+        write 3;
+    }
+
+    if (d > 99) {
+        write d;
+    }
+    otherwise {
+        write 0;
+    }
+
+    for_loop (i = 1; i <= 5; i = i + 1) {
+        write i;
+    }
+
+    n = 3;
+    while (n) {
+        write n;
+    }
+
+    square(s);
+    giveback 0;
+}
